@@ -147,11 +147,10 @@ function HomeSection({ setActiveTab }) {
           Building Natural Interfaces
         </div>
         
-        <h1 className="text-4xl sm:text-6xl font-extrabold text-stone-100 tracking-tight leading-tight">
+        {/* Yahan par poore naam ka color ek jaisa kar diya hai */}
+        <h1 className="text-4xl sm:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-orange-300 to-rose-300 tracking-tight leading-tight">
           Saurav Sugreev <br /> 
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-orange-300 to-rose-300">
-            Rupnar
-          </span>
+          Rupnar
         </h1>
         
         <p className="text-base sm:text-lg text-stone-400 max-w-md mx-auto md:mx-0 font-light leading-relaxed">
@@ -191,7 +190,7 @@ function AboutSection() {
       </h2>
       <div className="p-8 rounded-3xl nature-glass space-y-6">
         <p className="text-stone-300 text-base sm:text-lg leading-relaxed font-light">
-          Currently pursuing a <span className="text-amber-300 font-medium">BS in Electronic Systems at IIT Madras</span>. I specialize in designing and deploying intelligent AI systems, real-time networking protocols, and web applications that feel natural and intuitive.
+          Currently pursuing <span className="text-amber-300 font-medium">BS at IIT Madras and BTech at VIT Pune</span>. I specialize in designing and deploying intelligent AI systems, real-time networking protocols, and web applications that feel natural and intuitive.
         </p>
         
         <div className="pt-4">
