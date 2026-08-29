@@ -271,22 +271,36 @@ function ProjectsSection() {
 // ================= SLIDE 4: CONTACT =================
 function ContactSection() {
   return (
-    <div className="w-full text-center space-y-6">
-      <div className="inline-flex p-5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 shadow-[0_0_30px_rgba(251,191,36,0.15)]">
-        <Mail size={36} />
+    <div className="w-full text-center space-y-8">
+      
+      {/* Floating Mail Icon */}
+      <div className="inline-flex p-5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 shadow-[0_0_30px_rgba(251,191,36,0.15)] animate-[gentleFloat_4s_ease-in-out_infinite]">
+        <Mail size={40} />
       </div>
-      <h2 className="text-3xl sm:text-5xl font-extrabold text-stone-100 tracking-tight">Let's Connect.</h2>
-      <p className="text-stone-400 max-w-md mx-auto font-light text-base sm:text-lg leading-relaxed">
-        Always open to discussing system architecture, generative AI models, or potential collaborations.
-      </p>
-      <div className="pt-4">
+      
+      <div className="space-y-5">
+        <h2 className="text-4xl sm:text-6xl font-extrabold text-stone-100 tracking-tight">Let's Connect.</h2>
+        
+        {/* Aesthetic Quote */}
+        <div className="flex justify-center">
+          <p className="text-stone-400 max-w-lg font-light text-lg sm:text-xl leading-relaxed italic border-l-2 border-amber-500/40 pl-5 py-1 text-left">
+            "Whenever you find yourself with some free time, <br className="hidden sm:block" /> 
+            <span className="text-amber-200/80">let's connect and build something extraordinary."</span>
+          </p>
+        </div>
+      </div>
+
+      {/* Direct Mailto Button */}
+      <div className="pt-8">
         <a 
-          href="mailto:sauravrupnar@gmail.com" 
-          className="inline-block px-8 py-3.5 bg-gradient-to-r from-amber-200 to-orange-300 text-stone-900 font-bold rounded-full hover:scale-105 hover:shadow-[0_0_30px_rgba(251,191,36,0.3)] transition-all duration-300"
+          href="mailto:rupnarsaurabh2@gmail.com" 
+          className="group relative inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-amber-200 to-orange-300 text-stone-900 font-bold rounded-full hover:scale-105 hover:shadow-[0_0_40px_rgba(251,191,36,0.4)] transition-all duration-300"
         >
-          Send a Message
+          <Mail size={20} className="group-hover:-rotate-12 transition-transform duration-300" />
+          <span>Drop an Email</span>
         </a>
       </div>
+      
     </div>
   );
 }
