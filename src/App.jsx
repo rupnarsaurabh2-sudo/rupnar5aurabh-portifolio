@@ -71,6 +71,19 @@ export default function App() {
         <div className="absolute bottom-[-10%] right-[-10%] w-[600px] h-[600px] rounded-full bg-teal-600/10 blur-[150px] animate-pulse" style={{ animationDelay: '2s' }}></div>
       </div>
 
+      {/* 🌟 Global Floating Handle (Top Left) */}
+      <div className="fixed top-6 left-6 md:top-8 md:left-10 z-[60] animate-float-dock cursor-default">
+        <div className="nature-glass px-4 py-2 rounded-full flex items-center gap-2.5 border border-white/5 shadow-lg hover:border-amber-500/30 transition-all duration-300">
+          <div className="relative flex h-2 w-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+          </div>
+          <span className="font-mono text-sm md:text-base font-semibold text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-orange-300 tracking-wider">
+            @rupnar5aurabh
+          </span>
+        </div>
+      </div>
+
       {/* 🍃 Floating Nature Dock (Sidebar) */}
       <aside className="fixed left-4 md:left-8 top-1/2 z-50 animate-float-dock hidden sm:flex flex-col items-center gap-3 p-2.5 rounded-full nature-glass">
         
@@ -141,13 +154,12 @@ function DockBtn({ id, icon, activeTab, setActiveTab, label }) {
 function HomeSection({ setActiveTab }) {
   return (
     <div className="flex flex-col md:flex-row items-center justify-between gap-10">
-      <div className="flex-1 space-y-6 text-center md:text-left">
+      <div className="flex-1 space-y-6 text-center md:text-left mt-8 md:mt-0">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-950/30 border border-amber-800/30 text-amber-300 text-xs font-medium tracking-wide">
           <Leaf size={14} className="animate-pulse" />
           Building Natural Interfaces
         </div>
         
-        {/* Yahan par poore naam ka color ek jaisa kar diya hai */}
         <h1 className="text-4xl sm:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-orange-300 to-rose-300 tracking-tight leading-tight">
           Saurav Sugreev <br /> 
           Rupnar
@@ -184,7 +196,7 @@ function HomeSection({ setActiveTab }) {
 // ================= SLIDE 2: ABOUT =================
 function AboutSection() {
   return (
-    <div className="w-full">
+    <div className="w-full mt-8 md:mt-0">
       <h2 className="text-3xl font-bold text-stone-100 mb-6 flex items-center gap-3">
         About Me
       </h2>
@@ -211,7 +223,7 @@ function AboutSection() {
 // ================= SLIDE 3: PROJECTS =================
 function ProjectsSection() {
   return (
-    <div className="w-full">
+    <div className="w-full mt-8 md:mt-0">
       <h2 className="text-3xl font-bold text-stone-100 mb-6">Selected Works</h2>
       <div className="grid md:grid-cols-2 gap-6">
         
@@ -262,6 +274,30 @@ function ProjectsSection() {
           </div>
         </div>
 
+        {/* Project 3: Ranker Vault Test Series */}
+        <div className="group p-6 rounded-3xl nature-glass hover:border-rose-500/30 hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
+          <div className="absolute inset-0 bg-rose-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div className="relative z-10">
+            <div className="flex justify-between items-start mb-6">
+              <div className="p-3 bg-rose-500/10 rounded-2xl text-rose-400">
+                <Terminal size={24} />
+              </div>
+              <a href="https://test-series-six-omega.vercel.app/" target="_blank" rel="noreferrer" className="p-2 rounded-full bg-white/5 hover:bg-rose-500/20 text-stone-400 hover:text-rose-300 transition-colors">
+                <ExternalLink size={18} />
+              </a>
+            </div>
+            <h3 className="text-xl font-bold text-stone-100 mb-2 group-hover:text-rose-300 transition-colors">Ranker Vault</h3>
+            <p className="text-sm text-stone-400 font-light leading-relaxed mb-6">
+              An advanced test series and mock exam platform designed for competitive preparation and real-time performance analytics.
+            </p>
+            <div className="flex gap-2">
+              <span className="text-[11px] font-medium px-2.5 py-1 rounded-md bg-stone-800/50 text-rose-200/90">EdTech</span>
+              <span className="text-[11px] font-medium px-2.5 py-1 rounded-md bg-stone-800/50 text-rose-200/90">React</span>
+              <span className="text-[11px] font-medium px-2.5 py-1 rounded-md bg-stone-800/50 text-rose-200/90">Analytics</span>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   );
@@ -270,7 +306,7 @@ function ProjectsSection() {
 // ================= SLIDE 4: CONTACT =================
 function ContactSection() {
   return (
-    <div className="w-full text-center space-y-8">
+    <div className="w-full text-center space-y-8 mt-8 md:mt-0">
       
       {/* Floating Mail Icon */}
       <div className="inline-flex p-5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 shadow-[0_0_30px_rgba(251,191,36,0.15)] animate-[gentleFloat_4s_ease-in-out_infinite]">
